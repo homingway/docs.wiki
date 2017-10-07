@@ -4,9 +4,7 @@ tr6w5we3jhefuspg
 
 ```
 CODETYPE,CODE,DSCR
-
 "CONSTRUC","1","打桩混合"
-
 "CONSTRUC","10","框架剪刀墙"
 
 ```
